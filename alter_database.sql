@@ -1,0 +1,2 @@
+ALTER TABLE ROOM ADD COLUMN reservation_history TEXT;
+ALTER TABLE ROOM2 ADD COLUMN reservation_history TEXT;
